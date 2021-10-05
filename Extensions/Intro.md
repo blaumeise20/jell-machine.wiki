@@ -1,0 +1,1 @@
+Extensions are one of the core features of Jell Machine. You can make them for other users to improve game experience or add new cells.
